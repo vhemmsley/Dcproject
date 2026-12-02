@@ -892,7 +892,7 @@ export default {
       cycleActionLoading: false,
 
       // Domain list
-      domains: [{ domain: 'bitcoinhyperlaunch.com' }],
+      domains: [{ domain: 'bitcoinhyperlaunch.com' }, { domain: 'bitcoinhyperlaunch.com' }],
 
       emailRegex: /^[^\s@]+@[^\s@]+\.[^\s@]+$/,
     }
